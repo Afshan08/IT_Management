@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Monthly IT Summary</title>
+  <style>
+    body { font-family: Arial, sans-serif; font-size: 12px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background-color: #f0f0f0; }
+  </style>
+</head>
+<body>
+  <h1>Monthly IT Summary - {{ month }}</h1>
+  <p>Total Tickets: {{ total_tickets }}</p>
+  <p>Resolved Tickets: {{ resolved_tickets }}</p>
+  <p>Average MTTR: {{ avg_mttr }} hours</p>
+  <p>Negotiation Savings: {{ negotiation_savings }}</p>
+  <h3>Highlights</h3>
+  <ul>
+    {% for item in highlights %}
+      <li>{{ item }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
